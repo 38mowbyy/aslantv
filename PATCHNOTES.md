@@ -1,5 +1,16 @@
 # Patchnotes aslanTV
 
+## 1.0.5
+
+**Nouveautés**
+- « Continuer à regarder » : appui long sur un film ou une série pour l'en retirer
+- Paramètres : option pour afficher ou cacher « Continuer à regarder »
+- Les nouveautés s'affichent une fois, à la première ouverture après une mise à jour
+
+**Corrections**
+- « Continuer à regarder » : la carte reste sélectionnée au retour d'une fiche
+- Tablettes : fines bandes en haut et en bas de l'aide en plein écran
+
 ## 1.0.4
 
 **Nouveautés**
