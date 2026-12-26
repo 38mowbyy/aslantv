@@ -1,5 +1,19 @@
 # Patchnotes aslanTV
 
+## 1.0.6
+
+**Nouveautés**
+- Audio > « Décalage du son… » : recale le son sur l'image, jusqu'à 15 secondes, retenu pour chaque chaîne
+- Lecteur : les favoris sont une étoile, vide ou pleine, à gauche des boutons
+
+**Corrections**
+- Des chaînes chargeaient sans fin ou affichaient « Format vidéo non pris en charge », à cause d'un son mal envoyé
+- Si le son d'une chaîne est illisible, l'image est lue quand même
+
+**Améliorations**
+- Lecteur : boutons en rectangles aux bords arrondis
+- Tablettes : plus de bouton « Pause » sur les chaînes en direct
+
 ## 1.0.5
 
 **Nouveautés**
