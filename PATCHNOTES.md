@@ -1,5 +1,16 @@
 # Patchnotes aslanTV
 
+## 1.0.7
+
+**Corrections**
+- Films et séries s'arrêtaient souvent pour charger après un moment de lecture
+- Des chaînes chargeaient encore sans fin, à cause d'un son mal annoncé
+- Après des heures de lecture, plus aucune chaîne ne s'ouvrait : le lecteur bloqué est maintenant relancé automatiquement
+
+**Améliorations**
+- Films, séries et chaînes : plus d'avance chargée, pour mieux passer les coupures du réseau
+- Une chaîne qui ne s'ouvre jamais affiche un message clair au lieu de charger sans fin
+
 ## 1.0.6
 
 **Nouveautés**
